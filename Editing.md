@@ -19,6 +19,10 @@ Then, While in copy / cut mode you can press `d` to paste.
 In cut mode, The original area you selected will be replaced in with empty pixels.
 
 # Color palettes
-KDP doesn't have a proper color picker (at the moment). You can select a color via the inconvenient `color r g b` console function. But a superior way is using color palettes. Which you should be using in your pixelart anyway. You can get some pre made ones from [lospec](https://lospec.com/palette-list). Just make sure to download the **PNG Image (1x)** option. From there there's a few ways to import it into KDP. The simplest is to drag & drop the file onto the palette section of KDP. Another way is to place your palette into the `palettes` folder in KDP's save directory, Then either set it as the default, By going into `config.ini`, And changing the `default` field under the `[palette]` header to `"palettes/your_palette.png"`. Or you can load it with the `loadPalette your_palette.png` console command
+KDP doesn't have a proper color picker (at the moment). You can select a color via the inconvenient `color r g b` console function. But a superior way is using color palettes. Which you should be using in your pixelart anyway. You can get some pre made ones from [lospec](https://lospec.com/palette-list). Just make sure to download the **PNG Image (1x)** option. From there there's a few ways to import it into KDP. 
+
+The simplest is to drag & drop the file onto the palette section of KDP. 
+
+Another way is to place your palette into the `palettes` folder in KDP's save directory, Then either set it as the default, By going into `config.ini`, And changing the `default` field under the `[palette]` header to `"palettes/your_palette.png"`. Or you can load it with the `loadPalette your_palette.png` console command
 
 The standard default palette is called [duel](https://lospec.com/palette-list/duel), It's from lospec.
