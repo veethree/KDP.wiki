@@ -1,0 +1,3 @@
+# Welcome to the KDP wiki!
+KDP is an entirely keyboard driven pixel art editor. It has a somewhat vim inspired control scheme. It's made with [löve](https://love2d.org).
+It's designed to be highly customizable and fast. Or as fast as it can be while ignoring the mouse. To that end there's a large config.ini file that controls just about everything about it, And has a selection of commands and keystrokes you can deploy to edit your pixelart.
