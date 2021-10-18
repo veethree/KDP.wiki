@@ -1,6 +1,7 @@
 One of my design goals for KDP is for it to be highly customizable. To that end, There is a config.ini file that gets created the first time you run KDP, Which you can edit to customize how KDP looks and behaves.
 
 Here's how it looks as for version 0.1.1
+
 ```
 [keys]
 cursor_warp_color_left="wcleft"
@@ -73,3 +74,21 @@ file="src/font/monogram.ttf"
 default="src/palette/duel-1x.png"
 
 ```
+
+Most of the setting should be pretty self explanatory. Some of the less obvious ones are:
+
+`command_timeout`: KDP Keeps track of your keystrokes internally. Each key you press is stored in a buffer, Which you can see on the bottom right after "cmd: ". This value is used to determine the time after which the buffer is cleared when no keys are pressed.
+
+`max_palette_columns` & `max_palette_rows`: These refer to the color palette on the right and how its rendered. The default values allow for a palette with 256 colors.
+
+`file_drop_action`: This value decides how KDP reacts to a file being dropped on it. This needs to be one of the following strings:
+* `region`: This is the default. It means that if the file is dropped over the palette area, It will be loaded as a palette, Otherwise it's loaded as an image.
+* `prompt`: A prompt will show up asking the user what to do.
+* `image`: All dropped files will be loaded as images
+* `palette`: All dropped files will be loaded as palettes
+
+`use_history`: If this is set to false, KDP Won't keep track of previous steps, And so undo and redo will not work.
+
+`show_grid`: If true, An outline is rendered around pixels in your image.
+
+`empty_pixel`: This determines what KDP Considers an empty pixel. Used for erasing and initializing new images.
