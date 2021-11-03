@@ -9,7 +9,7 @@ By default, You move your cursor around with the arrow keys. Beyond that you hav
 
 # Basic drawing and editing
 To draw, you press `d`. To erase you press `x`, You can hold these down and move the cursor around.
-To fill you press `f`, This works like the bucket tool available in most editing software.
+To fill you press `f`, This works like the bucket tool available in most editing software. To select the color under the cursor you press `t`.
 
 # Select mode & copy/cut mode
 To enter select mode you press `s`. This turns your cursor into a rectangle anchored to the pixel where you entered select mode. Use the arrow keys to select the area you wish to copy/cut.
